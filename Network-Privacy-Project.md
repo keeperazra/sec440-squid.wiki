@@ -3,7 +3,7 @@
 * Install squid with your preferred package manager
     * `apt install squid`
 * Configure squid, ideally using an emtpy/trimmed config file.
-    * Squid's default configuration file contains over 8000 lines of comments.
+    * Squid's default configuration file contains over 8000 lines of comments, ironically making it harder to configure.
     * Our configuration can be found [here](https://github.com/keeperazra/sec440-squid/blob/f97050aa6538cf716adf961289fd3e4009855688/squid.conf).
 * Important configuration options:
     * `acl blockeddomain dstdomain "/etc/squid/BadDomains.txt"` - Creates access control list blockeddomain to check against the specified file.
