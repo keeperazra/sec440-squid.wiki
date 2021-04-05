@@ -18,3 +18,9 @@
     * Additional sources can be added to Parse.py, but will require their own parsing, and an update to update.sh to remove the downloaded file(s).
 
 ## Purpose
+This setup allows us to accomplish multiple possible tasks at once.
+1. We can restrict outbound network traffic based on domain names or IP addresses (note: this would be used like `acl badips dst "/etc/squid/badips.txt"`). Our demonstration and configuration is built on domain names.
+2. We can have a host with no actual access to the internet still be able to have (restricted) access to the internet, as long as it can connect to the proxy server.
+3. We can have a web server on a private subnet become accessible to users of the proxy. If the proxy is not in use, they will not be able to access the web server. This can be used to hid the web content, and is more effective if connecting to the proxy requires a password.
+
+In the demonstration, we cover all three of these things. However, it is worth noting that we did not go for authentication. Mostly due to the fact that most authentication methods other than basic are not easy to setup, and that basic sends usernames and passwords in plaintext, which seems counterintuitive in a **Network Privacy Project**.
