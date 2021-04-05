@@ -1,3 +1,3 @@
 Welcome to the sec440-squid wiki!
 
-[[Network Privacy Project]]
+Documentation is at [[Network Privacy Project]]
